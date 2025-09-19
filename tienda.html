@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Camisetas</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #007BFF; /* Fondo azul */
+            margin: 0;
+            padding: 0;
+            color: #fff;
+        }
+
+        /* Barra superior */
+        header {
+            background-color: #0056b3; /* Azul más oscuro */
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        /* Contenedor de productos */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Cada producto */
+        .producto {
+            background-color: #ffffff;
+            color: #333;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .producto:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+        .producto img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .producto h3 {
+            margin: 10px 0 5px;
+        }
+        .precio {
+            font-weight: bold;
+            color: #007BFF;
+            font-size: 1.2em;
+        }
+
+        /* Botón de compra (estético) */
+        .producto button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        .producto button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #0056b3;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tienda de Camisetas</h1>
+    </header>
+
+    <section class="productos">
+        <div class="producto">
+            <img src="camiseta1.jpg" alt="Camiseta 1">
+            <h3>Camiseta Azul</h3>
+            <p class="precio">$20</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="camiseta2.jpg" alt="Camiseta 2">
+            <h3>Camiseta Roja</h3>
+            <p class="precio">$22</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="camiseta3.jpg" alt="Camiseta 3">
+            <h3>Camiseta Verde</h3>
+            <p class="precio">$18</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="camiseta4.jpg" alt="Camiseta 4">
+            <h3>Camiseta Negra</h3>
+            <p class="precio">$25</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="camiseta5.jpg" alt="Camiseta 5">
+            <h3>Camiseta Blanca</h3>
+            <p class="precio">$19</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="camiseta6.jpg" alt="Camiseta 6">
+            <h3>Camiseta Gris</h3>
+            <p class="precio">$21</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Tienda de Camisetas. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
